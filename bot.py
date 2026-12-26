@@ -7,7 +7,7 @@ import telebot
 from telebot import types
 
 # ================= НАСТРОЙКИ =================
-BOT_TOKEN = "9087896436:AAEJK8VRPtrBQid-yzlEK19blRUxJ0dji3M"
+BOT_TOKEN = ""
 USERS_FILE = "users.json"
 TZ = datetime.timezone(datetime.timedelta(hours=10))  # Уссурийск / Владивосток (UTC+10)
 NOTIFY_HOUR = 7    # Во сколько слать утреннюю рассылку
